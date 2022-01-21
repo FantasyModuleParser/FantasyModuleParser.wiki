@@ -1,2 +1,2 @@
-# How To Create A Project
 Creating a project is at the heart of Fantasy Module Parser. It creates a central location where all data is stored (NPCs, Spells, etc...). A project's content is also what's used to export to Fantasy Grounds.
+## Accessing The Project Options
